@@ -1,5 +1,7 @@
 import platform
 
+import utils.transport
+import utils.session
 impl = platform.python_implementation()
 ver = platform.version()
 mach = platform.machine()
